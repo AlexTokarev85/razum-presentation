@@ -1,0 +1,46 @@
+/* Разум / СИУЗ: independent HTML/CSS adaptations of interaction patterns in the supplied 21st library. */
+.rz-module-tools{width:100%;padding:24px max(24px,calc((100% - 1200px)/2));box-sizing:border-box;background:#f5f8fd;color:#171a22;font-family:Inter,sans-serif}
+.rz-module-tools[hidden]{display:none!important}
+.rz-tools-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 24px;align-items:end}
+.rz-module-label{display:block;font:600 18px/1.4 Montserrat,sans-serif;margin:0 0 8px;color:#15273f}
+.rz-search-field{display:flex;align-items:center;gap:12px;padding:0 16px;background:#fff;border:1px solid #c9d9ed;border-radius:12px;min-width:0}
+.rz-search-field:focus-within{outline:2px solid #73a5e5;outline-offset:2px}
+.rz-search-field svg{flex:none;color:#315f91}
+.rz-search-field input{min-width:0;flex:1;width:100%;font:400 16px/24px Inter,sans-serif;color:#142138;padding:14px 0;border:0;background:transparent;outline:none!important}
+.rz-search-field input::-webkit-search-cancel-button{display:none}
+.rz-search-field button,.rz-empty button{flex:none;padding:8px 10px;background:#eaf2fd;border-radius:7px;color:#214f91;font:600 14px/20px Inter,sans-serif;border:0;cursor:pointer}
+.rz-search-field button[hidden]{display:none!important}
+.rz-search-status{align-self:center;font:500 14px/21px Inter,sans-serif;color:#344b67}
+.rz-search-hint{font-size:13px;line-height:20px;color:#556176;grid-column:1/-1;margin:0}
+.rz-empty{grid-column:1/-1;background:#fff;border:1px solid #d7e3f0;border-radius:12px;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.rz-empty[hidden]{display:none!important}
+#n-3643-3429{padding-top:16px!important;padding-bottom:16px!important}
+.rz-group-nav{width:100%;max-width:1200px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.rz-group-nav>span{color:#344b67;font:500 14px/20px Inter,sans-serif}
+.rz-group-links{flex:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;min-width:0;padding:5px;background:#eaf2fd;border:1px solid #d7e3f0;border-radius:12px}
+.rz-group-links a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:9px 10px;border-radius:8px;color:#214f91;text-align:center;font:600 14px/20px Inter,sans-serif;transition:background .18s,color .18s;text-decoration:none;overflow-wrap:anywhere}
+.rz-group-links a:hover,.rz-group-links a[aria-current="location"]{background:#fff;color:#143c74;box-shadow:0 1px 4px #143c7414}
+.rz-group-links a:focus-visible{outline:2px solid #3479cf;outline-offset:2px}
+body[data-page="3506:875"] section[id^="n-3643-"]{scroll-margin-top:20px}
+.rz-module-match:focus-visible{outline:2px solid #3479cf!important;outline-offset:-2px}
+.siuz-flow .siuz-arrow{position:relative;overflow:visible;color:#527cad}
+.siuz-flow .siuz-arrow::after{content:"";position:absolute;pointer-events:none;top:50%;left:10%;width:8px;height:8px;background:#84baff;border-radius:50%;box-shadow:0 0 10px #64a2f0;opacity:0}
+.rz-flow-seen .siuz-arrow::after{animation:rz-signal .85s ease-out 1}
+.rz-flow-seen .siuz-arrow:nth-child(4)::after{animation-delay:.35s}
+@keyframes rz-signal{0%{opacity:0;translate:0 -50%}20%{opacity:1}85%{opacity:1}100%{opacity:0;translate:27px -50%}}
+#n-3786-398.rz-flow-seen #n-3786-406 img,#n-3786-398.rz-flow-seen #n-3786-420 img{animation:rz-connection 1s ease-out 1}
+#n-3786-398.rz-flow-seen #n-3786-420 img{animation-delay:.3s}
+@keyframes rz-connection{0%,100%{filter:none}45%{filter:brightness(1.35) drop-shadow(0 0 5px #8bbdff)}}
+#n-3785-206>[data-name^="Фаза /"]{position:relative}
+#n-3785-206 .rz-stage-seen [data-name="Итог этапа"]{animation:rz-stage .55s ease-out 1}
+#n-3785-206>[data-name^="Фаза /"]:nth-child(2) [data-name="Итог этапа"]{animation-delay:.10s}
+#n-3785-206>[data-name^="Фаза /"]:nth-child(3) [data-name="Итог этапа"]{animation-delay:.20s}
+#n-3785-206>[data-name^="Фаза /"]:nth-child(4) [data-name="Итог этапа"]{animation-delay:.30s}
+@keyframes rz-stage{0%,100%{box-shadow:inset 0 0 0 0 #3479cf00}50%{box-shadow:inset 0 0 0 2px #73a5e5}}
+#siuz-principles .siuz-principle,#siuz-scenarios .siuz-preview{transition:border-color .2s,box-shadow .2s}
+#siuz-principles .siuz-principle:hover,#siuz-scenarios .siuz-preview:hover{border-color:#98b5d9;box-shadow:0 4px 18px #173d690b}
+#siuz-principles .rz-panel-seen,#siuz-scenarios .rz-panel-seen{animation:rz-panel .45s ease-out 1}
+@keyframes rz-panel{0%{transform:translateY(5px)}100%{transform:translateY(0)}}
+@media(max-width:900px){.rz-group-nav{display:grid;gap:10px}.rz-group-links{grid-template-columns:repeat(2,minmax(0,1fr))}.rz-tools-inner{grid-template-columns:minmax(0,1fr);gap:8px}.rz-search-hint{display:none}.rz-module-tools{padding:20px 24px}.rz-search-field{padding:0 12px}.rz-search-status{margin-top:2px}}
+@media(max-width:600px){.rz-module-tools{padding:20px}.rz-group-links a{font-size:13px}.rz-search-field button{font-size:13px;padding:6px 8px}.rz-search-field input{font-size:16px}.siuz-flow .siuz-arrow::after{left:calc(50% - 4px)}}
+@media(prefers-reduced-motion:reduce){.rz-flow-seen .siuz-arrow::after,#n-3786-398.rz-flow-seen img,#n-3785-206 .rz-stage-seen [data-name="Итог этапа"],#siuz-principles .rz-panel-seen,#siuz-scenarios .rz-panel-seen{animation:none!important}.rz-group-links a,.siuz-principle,.siuz-preview{transition:none!important}}
